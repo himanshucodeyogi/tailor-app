@@ -1,0 +1,47 @@
+name: ta_flutter
+description: Tailor Flow - Tailor Shop Management App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # HTTP client
+  http: ^1.2.0
+  # Local preferences
+  shared_preferences: ^2.2.2
+  # Encrypted token storage
+  flutter_secure_storage: ^9.2.4
+  # State management
+  flutter_riverpod: ^2.5.1
+  # Navigation
+  go_router: ^13.2.0
+  # Date formatting
+  intl: ^0.19.0
+  # UI utilities
+  flutter_slidable: ^3.1.0
+  shimmer: ^3.0.0
+  badges: ^3.1.2
+  cupertino_icons: ^1.0.2
+  # Image picker for camera/gallery
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/app_icon.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/

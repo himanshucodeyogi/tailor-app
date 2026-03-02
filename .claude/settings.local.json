@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(flutter --version:*)",
+      "Bash(flutter pub get:*)",
+      "Bash(flutter devices:*)",
+      "Bash(flutter run:*)",
+      "Bash(npm run dev:*)",
+      "Bash(curl:*)",
+      "Bash(flutter analyze:*)",
+      "Bash(flutter create:*)",
+      "Bash(start ms-settings:developers)",
+      "Bash(taskkill:*)",
+      "Bash(tasklist:*)",
+      "Bash(powershell:*)",
+      "Bash(node:*)",
+      "Bash(flutter build:*)",
+      "Bash(del \"C:\\\\Users\\\\codey\\\\allcode\\\\ta_flutter\\\\build\\\\app\\\\outputs\\\\flutter-apk\\\\app-release.apk\")",
+      "Bash(flutter clean:*)",
+      "Bash(dart run:*)",
+      "Bash(start chrome)",
+      "Bash(cmd /c \"taskkill /IM chrome.exe /F & start chrome\")",
+      "Bash(cmd /c \"del /Q C:\\\\Users\\\\codey\\\\allcode\\\\ta_flutter\\\\build\\\\app\\\\outputs\\\\flutter-apk\\\\*.apk 2>nul && echo Deleted old APKs || echo No old APKs found\")",
+      "mcp__ide__getDiagnostics",
+      "Bash(findstr:*)",
+      "Bash(timeout:*)",
+      "Bash(ping:*)",
+      "Bash(python -m json.tool:*)",
+      "WebFetch(domain:tailor-gj6o.onrender.com)"
+    ]
+  }
+}
